@@ -1,0 +1,11 @@
+node_modules
+.vercel
+dist
+screenshots
+artifacts
+.grok
+*.log
+.DS_Store
+.node_modules.lock
+.node_modules.tmp.*
+
