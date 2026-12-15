@@ -35,6 +35,7 @@ export function Compare() {
               aria-label="Vergleich zwischen kürzerem und längerem Haar"
               aria-valuetext={`${value} Prozent langes Haar`}
               onChange={(event) => setValue(Number(event.target.value))}
+              suppressHydrationWarning
             />
           </div>
           <div className="tags">

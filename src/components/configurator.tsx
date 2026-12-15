@@ -43,6 +43,7 @@ export function Configurator({ compact = false }: { compact?: boolean }) {
             max={70}
             value={length}
             onChange={(event) => setLength(Number(event.target.value))}
+            suppressHydrationWarning
           />
         </label>
         <div>

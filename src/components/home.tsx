@@ -19,26 +19,26 @@ export function Home() {
       <section id="conny" className="section day">
         <div className="frame split">
           <Reveal>
-            <p className="kicker">Das Gesicht</p>
+            <p className="kicker">Persönlich</p>
             <h2 className="display" style={{ fontSize: "clamp(3.4rem, 8vw, 6.5rem)" }}>
               Conny
             </h2>
             <p className="lede" style={{ marginTop: "1.25rem" }}>
-              HAARVINCI trägt einen Namen und eine Hand. Conny führt das Atelier. Biografie,
-              Stimme und Porträt sind reserviert — hier steht noch kein erfundenes Leben.
+              Nach dem Film bleibt das Gesicht im Raum. Ich arbeite in Kiel am eigenen Haar —
+              Länge und Dichte werden eingewebt, nicht darübergelegt.
             </p>
             <p className="note mute" style={{ marginTop: "1rem" }}>
-              Platzhalter · Persönliche Vorstellung folgt mit Freigabe.
+              Filmstudie · erfundene Figur für diesen Entwurf, kein dokumentarisches Porträt.
             </p>
           </Reveal>
           <figure className="portrait">
             <img
-              src="/film/after.jpg"
-              alt="Platzhalter. Rückenansicht mit langem Haar, nicht Conny, kein Kundenfoto."
+              src="/film/conny.jpg"
+              alt="Filmstudie: erfundene Figur als Conny, Nachtfilm mit Champagnerlicht. Kein dokumentarisches Porträt."
             />
             <figcaption>
-              <span className="chip">Platzhalter</span>
-              <span className="mute">Studie, nicht das Porträt</span>
+              <span className="chip">Filmstudie</span>
+              <span className="mute">Nachtfilm · nicht veröffentlicht</span>
             </figcaption>
           </figure>
         </div>
