@@ -1105,3 +1105,196 @@ input[type="range"].line {
   background: var(--color-night);
   aspect-ratio: 16 / 9;
 }
+
+.weave {
+  display: grid;
+  min-width: 0;
+  max-width: 100%;
+  background:
+    radial-gradient(55% 42% at 32% 40%, rgba(196, 165, 116, 0.14), transparent 68%),
+    var(--color-night);
+  color: var(--color-ivory);
+  color-scheme: dark;
+}
+
+.weave-stage {
+  position: relative;
+  height: 72svh;
+  min-height: 24rem;
+  overflow: hidden;
+}
+
+.weave-view {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+
+.weave-view canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.weave-fallback {
+  position: absolute;
+  inset: auto 1.25rem 5rem;
+  margin: 0;
+  max-width: 22rem;
+}
+
+.weave-tag,
+.weave-hint {
+  position: absolute;
+  margin: 0;
+  pointer-events: none;
+}
+
+.weave-tag {
+  left: 1.15rem;
+  bottom: 1.1rem;
+}
+
+.weave-tag strong {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 0.88;
+}
+
+.weave-hint {
+  right: 1.15rem;
+  bottom: 1.15rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-mute);
+}
+
+.weave-panel {
+  min-width: 0;
+  max-width: 100%;
+  padding: 1.25rem 1.25rem 2.5rem;
+}
+
+.weave-copy {
+  margin: 0.8rem 0 0;
+  max-width: 28rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.25;
+}
+
+.weave-steps {
+  display: flex;
+  gap: 0.45rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 1.1rem 0 0;
+  padding: 0 0 0.2rem;
+  list-style: none;
+  overflow-x: auto;
+}
+
+.weave-steps button {
+  display: flex;
+  gap: 0.7rem;
+  align-items: baseline;
+  min-height: 44px;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--color-line);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+}
+
+.weave-steps button[aria-current="step"] {
+  border-color: var(--color-champagne);
+  color: var(--color-champagne);
+}
+
+.weave-name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.weave-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.weave-nav button {
+  min-height: 44px;
+  padding: 0 0.85rem;
+  border: 1px solid var(--color-line);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.weave-nav button[aria-pressed="true"] {
+  border-color: var(--color-champagne);
+  color: var(--color-champagne);
+}
+
+.weave-nav button:disabled {
+  opacity: 0.35;
+}
+
+.weave-note {
+  margin: 1rem 0 0;
+  max-width: 28rem;
+  color: var(--color-mute);
+  font-size: 0.9rem;
+}
+
+@media (min-width: 960px) {
+  .weave {
+    grid-template-columns: minmax(0, 1.45fr) minmax(18rem, 0.7fr);
+    align-items: stretch;
+  }
+
+  .weave-stage {
+    height: auto;
+    min-height: calc(100svh - var(--header-h));
+  }
+
+  .weave-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 2rem 2rem 0.25rem;
+  }
+
+  .weave-steps {
+    display: grid;
+    overflow: visible;
+    margin-top: 1.4rem;
+  }
+
+  .weave-steps button {
+    justify-content: flex-start;
+    width: 100%;
+    padding: 0.7rem 0.1rem;
+    border: 0;
+    border-bottom: 1px solid var(--color-line);
+    white-space: normal;
+  }
+
+  .weave-name {
+    font-size: 1.85rem;
+  }
+}
+

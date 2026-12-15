@@ -19,7 +19,7 @@ export type Chapter = {
 export const chapters: Chapter[] = [
   { num: "01", title: "Film", note: "Einstieg mit Conny", to: "/", hash: "film" },
   { num: "02", title: "Conny", note: "Das Gesicht des Ateliers", to: "/", hash: "conny" },
-  { num: "03", title: "Weaving", note: "Methode und Erklärfilm", to: "/methode" },
+  { num: "03", title: "Weaving", note: "Modell in sechs Schritten", to: "/methode" },
   { num: "04", title: "Länge und Dichte", note: "Zwei Aufgaben", to: "/", hash: "dichte" },
   { num: "05", title: "Haarwelten", note: "Horizontal", to: "/welten" },
   { num: "06", title: "Vorher / Nachher", note: "Schieberegler", to: "/", hash: "vergleich" },

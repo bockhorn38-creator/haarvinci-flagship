@@ -88,7 +88,7 @@ export function Home() {
             </ol>
             <p style={{ marginTop: "1.5rem" }}>
               <Link to="/methode" className="text-link">
-                Methode öffnen
+                Modell der Methode
               </Link>
             </p>
           </Reveal>
