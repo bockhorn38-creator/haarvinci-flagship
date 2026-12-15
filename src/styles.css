@@ -1298,3 +1298,147 @@ input[type="range"].line {
   }
 }
 
+.faden {
+  background: var(--color-night);
+  color: var(--color-ivory);
+}
+
+.faden-stage {
+  position: relative;
+  height: calc(100svh - var(--header-h));
+  min-height: 32rem;
+  overflow: hidden;
+  touch-action: none;
+  background: #100e0c;
+}
+
+.faden-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(80% 50% at 70% 20%, rgba(196, 165, 116, 0.16), transparent 60%),
+    #100e0c;
+}
+
+.faden-layer img,
+.faden-layer video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.faden-layer img {
+  filter: saturate(0.85);
+}
+
+.faden-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 14, 12, 0.88) 0%, rgba(16, 14, 12, 0.12) 48%, rgba(16, 14, 12, 0.28) 100%);
+}
+
+.faden-copy {
+  position: absolute;
+  right: 1.1rem;
+  bottom: 1.15rem;
+  left: 3.4rem;
+  z-index: 1;
+}
+
+.faden-copy h1 {
+  margin: 0.3rem 0 0;
+  max-width: 11ch;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 8vw, 5.4rem);
+  line-height: 0.9;
+}
+
+.faden-copy p:last-child {
+  max-width: 28rem;
+  margin: 0.8rem 0 0;
+  color: var(--color-ivory-deep);
+}
+
+.faden-thread {
+  position: absolute;
+  z-index: 3;
+  top: 1.4rem;
+  bottom: 1.4rem;
+  left: 0.35rem;
+  width: 2.8rem;
+}
+
+.faden-thread::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: linear-gradient(var(--color-champagne), rgba(196, 165, 116, 0.15));
+}
+
+.faden-knot {
+  position: absolute;
+  left: 50%;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  transform: translate(-50%, -50%);
+}
+
+.faden-knot i {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--color-champagne);
+  border-radius: 50%;
+}
+
+.faden-knot[aria-current="true"] i {
+  background: var(--color-champagne);
+  box-shadow: 0 0 0 6px rgba(196, 165, 116, 0.16);
+}
+
+.faden-hint {
+  position: absolute;
+  z-index: 3;
+  top: 1.15rem;
+  right: 1.15rem;
+  margin: 0;
+  color: var(--color-mute);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.faden-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.faden-note {
+  max-width: 36rem;
+  margin: 0;
+  padding: 1rem 1.25rem 2.5rem 1.25rem;
+  color: var(--color-mute);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 720px) {
+  .faden-copy h1 {
+    font-size: clamp(2.15rem, 11vw, 3.4rem);
+  }
+}
+
+

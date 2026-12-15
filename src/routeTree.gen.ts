@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AtelierRouteImport } from './routes/atelier'
 import { Route as BeratungRouteImport } from './routes/beratung'
+import { Route as EinblickRouteImport } from './routes/einblick'
 import { Route as KonfiguratorRouteImport } from './routes/konfigurator'
 import { Route as LeistungenRouteImport } from './routes/leistungen'
 import { Route as MethodeRouteImport } from './routes/methode'
@@ -31,6 +32,11 @@ const AtelierRoute = AtelierRouteImport.update({
 const BeratungRoute = BeratungRouteImport.update({
   id: '/beratung',
   path: '/beratung',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EinblickRoute = EinblickRouteImport.update({
+  id: '/einblick',
+  path: '/einblick',
   getParentRoute: () => rootRouteImport,
 } as any)
 const KonfiguratorRoute = KonfiguratorRouteImport.update({
@@ -63,6 +69,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/atelier': typeof AtelierRoute
   '/beratung': typeof BeratungRoute
+  '/einblick': typeof EinblickRoute
   '/konfigurator': typeof KonfiguratorRoute
   '/leistungen': typeof LeistungenRoute
   '/methode': typeof MethodeRoute
@@ -73,6 +80,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/atelier': typeof AtelierRoute
   '/beratung': typeof BeratungRoute
+  '/einblick': typeof EinblickRoute
   '/konfigurator': typeof KonfiguratorRoute
   '/leistungen': typeof LeistungenRoute
   '/methode': typeof MethodeRoute
@@ -84,6 +92,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/atelier': typeof AtelierRoute
   '/beratung': typeof BeratungRoute
+  '/einblick': typeof EinblickRoute
   '/konfigurator': typeof KonfiguratorRoute
   '/leistungen': typeof LeistungenRoute
   '/methode': typeof MethodeRoute
@@ -96,6 +105,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atelier'
     | '/beratung'
+    | '/einblick'
     | '/konfigurator'
     | '/leistungen'
     | '/methode'
@@ -106,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atelier'
     | '/beratung'
+    | '/einblick'
     | '/konfigurator'
     | '/leistungen'
     | '/methode'
@@ -116,6 +127,7 @@ export interface FileRouteTypes {
     | '/'
     | '/atelier'
     | '/beratung'
+    | '/einblick'
     | '/konfigurator'
     | '/leistungen'
     | '/methode'
@@ -127,6 +139,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AtelierRoute: typeof AtelierRoute
   BeratungRoute: typeof BeratungRoute
+  EinblickRoute: typeof EinblickRoute
   KonfiguratorRoute: typeof KonfiguratorRoute
   LeistungenRoute: typeof LeistungenRoute
   MethodeRoute: typeof MethodeRoute
@@ -155,6 +168,13 @@ declare module '@tanstack/react-router' {
       path: '/beratung'
       fullPath: '/beratung'
       preLoaderRoute: typeof BeratungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/einblick': {
+      id: '/einblick'
+      path: '/einblick'
+      fullPath: '/einblick'
+      preLoaderRoute: typeof EinblickRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/konfigurator': {
@@ -199,6 +219,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AtelierRoute: AtelierRoute,
   BeratungRoute: BeratungRoute,
+  EinblickRoute: EinblickRoute,
   KonfiguratorRoute: KonfiguratorRoute,
   LeistungenRoute: LeistungenRoute,
   MethodeRoute: MethodeRoute,
